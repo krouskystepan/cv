@@ -36,7 +36,7 @@ export const resume: Resume = resumeSchema.parse({
         'Contributed to a team test automation suite of 300+ automated test cases across 4 CARIAD projects',
       ],
       printHighlights: [
-        'Python test automation for CARIAD infotainment and connectivity — 300+ automated cases across 4 projects (2 WP1, 2 WP2)',
+        'Python test automation for CARIAD infotainment and connectivity - 300+ automated cases across 4 projects (2 WP1, 2 WP2)',
         'Design Smoke, Sanity, and regression tests from Codebeamer; run campaigns on local and remote benches',
         'Analyze logs, report defects in Jira, and work with international QA and development teams',
         'Manage test automation code, pull requests, and peer reviews on GitHub',

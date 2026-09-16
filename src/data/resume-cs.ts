@@ -36,7 +36,7 @@ export const resumeCs: Resume = resumeSchema.parse({
         'Podílel se na týmové testovací automatizaci zahrnující 300+ automatizovaných testovacích případů napříč 4 projekty CARIAD',
       ],
       printHighlights: [
-        'Automatizace testů v Pythonu pro CARIAD infotainment a konektivitu — 300+ automatizovaných případů napříč 4 projekty (2× WP1, 2× WP2)',
+        'Automatizace testů v Pythonu pro CARIAD infotainment a konektivitu - 300+ automatizovaných případů napříč 4 projekty (2× WP1, 2× WP2)',
         'Smoke, Sanity a regresní scénáře podle Codebeamer; kampaně na lokálních i vzdálených benchích',
         'Analýza logů, reportování chyb v Jira a spolupráce s mezinárodními QA a vývojovými týmy',
         'Správa testovací automatizace, pull requesty a peer review na GitHubu',
