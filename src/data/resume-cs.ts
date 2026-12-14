@@ -23,10 +23,14 @@ export const resumeCs: Resume = resumeSchema.parse({
       location: 'Mladá Boleslav, Středočeský kraj, Česká republika · Hybrid',
       startDate: '2025-09-01',
       description:
-        'Automatizace testů v Pythonu pro CARIAD automotive infotainment a konektivitu napříč 4 projekty (2× WP1, 2× WP2). Po roce na HPP pokračuji na B2B kontraktu (IČO).',
+        'Automatizace testů v Pythonu pro CARIAD automotive infotainment a konektivitu napříč 4 projekty (2× WP1, 2× WP2), včetně generování kampaní z Codebeamer napojeného na CI bench workflow. Po roce na HPP pokračuji na B2B kontraktu (IČO).',
       responsibilities: [
         'Vyvíjel a udržoval automatizované testovací scénáře v Pythonu pro automobilové infotainment a konektivní systémy v projektech CARIAD',
         'Navrhoval a implementoval Smoke, Sanity a regresní testovací scénáře podle specifikací v Codebeamer',
+        'Postavil generátor kampaní řízený Codebeamer (vlastní repo): export test case podle testset ID, generování spustitelných kampaní přes Jinja2, validace, příprava konfigurovatelného bench prostředí (včetně GitHub ref větví), spuštění a publikace logů jako GitHub Actions artifacts',
+        'Napojil generování kampaní na existující vícestupňový bench workflow (booking → flash SW → příprava benče → běh kampaně → ukončení bookingu), aby týmy mohly spouštět běhy z CI',
+        'Upgradoval noční (~01:00) synchronizaci s Codebeamer tak, aby se definice kampaní aktualizovaly při změnách specifikací',
+        'Umožnil týmům generovat a spouštět kampaně z Codebeamer ID včetně sloučení test case z různých projektů do jedné finální kampaně',
         'Spouštěl a monitoroval automatizované testovací kampaně na lokálních i vzdálených testovacích benchích',
         'Analyzoval výsledky testů, zkoumal logy a hlásil chyby přes Jira ve spolupráci s mezinárodními QA a vývojovými týmy',
         'Spravoval testovací automatizaci, pull requesty a peer review přes GitHub',
@@ -34,20 +38,23 @@ export const resumeCs: Resume = resumeSchema.parse({
       ],
       achievements: [
         'Podílel se na týmové testovací automatizaci zahrnující 300+ automatizovaných testovacích případů napříč 4 projekty CARIAD',
+        'Navrhl a dodal generování kampaní z Codebeamer a CI spouštění na benči používané týmem, včetně sloučení test case z více projektů',
       ],
       printHighlights: [
         'Automatizace testů v Pythonu pro CARIAD infotainment a konektivitu - 300+ automatizovaných případů napříč 4 projekty (2× WP1, 2× WP2)',
+        'Postavil generování kampaní z Codebeamer (Jinja2) s validací, CI během na benči, noční sync a sloučením test case z více projektů',
         'Smoke, Sanity a regresní scénáře podle Codebeamer; kampaně na lokálních i vzdálených benchích',
         'Analýza logů, reportování chyb v Jira a spolupráce s mezinárodními QA a vývojovými týmy',
-        'Správa testovací automatizace, pull requesty a peer review na GitHubu',
         'Po roce na HPP pokračuji na B2B kontraktu (IČO)',
       ],
       technologies: [
         'Python',
         'uv',
+        'Jinja2',
         'Test Automation',
         'Jira',
         'GitHub',
+        'GitHub Actions',
         'Git',
         'Codebeamer',
         'CARIAD',
@@ -143,7 +150,7 @@ export const resumeCs: Resume = resumeSchema.parse({
       title: 'Discord Gambling Hub',
       description:
         'Multi-repo Discord kasino a virtuální ekonomika: evropská ruleta a interaktivní sessiony s počítaným RTP, ATM a ledger se schvalováním, VIP/predikce/raffly/questy, Next.js admin s prezentačním demem pouze pro čtení a sdílený TypeScript balíček.',
-      image: '/projects/discord-gambling-bot.png',
+      image: '/projects/discord-gambling-bot-v2.png',
       technologies: [
         'Next.js',
         'TypeScript',
@@ -167,7 +174,7 @@ export const resumeCs: Resume = resumeSchema.parse({
       title: 'Portfolio Platform',
       description:
         'Self-hosted Next.js portfolio platforma běžící na vlastním VPS se službami na subdoménách, nasazením přes GitHub Actions a lehkými interaktivními funkcemi jako achievements a interní nástroje.',
-      image: '/projects/portfolio.png',
+      image: '/projects/portfolio-v2.png',
       technologies: [
         'Next.js',
         'TypeScript',
