@@ -23,10 +23,14 @@ export const resume: Resume = resumeSchema.parse({
       location: 'Mladá Boleslav, Central Bohemia, Czech Republic · Hybrid',
       startDate: '2025-09-01',
       description:
-        'Python test automation for CARIAD automotive infotainment and connectivity across 4 projects (2 WP1, 2 WP2). After a 1-year full-time contract, I continue as a B2B contractor.',
+        'Python test automation for CARIAD automotive infotainment and connectivity across 4 projects (2 WP1, 2 WP2), including Codebeamer-driven campaign generation wired into bench CI. After a 1-year full-time contract, I continue as a B2B contractor.',
       responsibilities: [
         'Develop and maintain automated test suites in Python for automotive infotainment and connectivity systems in CARIAD projects',
         'Design and implement Smoke, Sanity, and regression test scenarios from Codebeamer specifications',
+        'Built a Codebeamer-driven campaign generator (own repo): export test cases by testset ID, render executable campaigns with Jinja2, validate inputs, prepare configurable bench environments (including GitHub ref branches), execute, and publish logs as GitHub Actions artifacts',
+        'Wired campaign generation into the existing multi-step bench workflow (booking → flash software → prepare bench → campaign run → end booking) so teams can start runs from CI',
+        'Upgraded the nightly (~01:00) Codebeamer sync so campaign definitions stay updated when specifications change',
+        'Enabled teams to generate and run campaigns from a Codebeamer ID, including merging test cases from different projects into one final campaign',
         'Execute and monitor automated test campaigns on local and remote test benches',
         'Analyze test results, investigate logs, and report defects through Jira in collaboration with international QA and development teams',
         'Manage test automation code, pull requests, and peer reviews via GitHub',
@@ -34,20 +38,23 @@ export const resume: Resume = resumeSchema.parse({
       ],
       achievements: [
         'Contributed to a team test automation suite of 300+ automated test cases across 4 CARIAD projects',
+        'Designed and shipped Codebeamer-to-campaign generation and CI bench execution used by the team, with multi-project test-case merge support',
       ],
       printHighlights: [
-        'Python test automation for CARIAD infotainment and connectivity — 300+ automated cases across 4 projects (2 WP1, 2 WP2)',
+        'Python test automation for CARIAD infotainment and connectivity - 300+ automated cases across 4 projects (2 WP1, 2 WP2)',
+        'Built Codebeamer-to-campaign generation (Jinja2) with validation, CI bench execution, nightly sync, and multi-project test-case merge',
         'Design Smoke, Sanity, and regression tests from Codebeamer; run campaigns on local and remote benches',
         'Analyze logs, report defects in Jira, and work with international QA and development teams',
-        'Manage test automation code, pull requests, and peer reviews on GitHub',
         'Continued as a B2B contractor after a 1-year full-time contract',
       ],
       technologies: [
         'Python',
         'uv',
+        'Jinja2',
         'Test Automation',
         'Jira',
         'GitHub',
+        'GitHub Actions',
         'Git',
         'Codebeamer',
         'CARIAD',
@@ -143,7 +150,7 @@ export const resume: Resume = resumeSchema.parse({
       title: 'Discord Gambling Hub',
       description:
         'A multi-repo Discord casino and virtual economy platform: European roulette and interactive sessions with computed RTP, gated ATM and ledger, VIP/predictions/raffles/quests, a Next.js admin with a read-only presentation demo, and one shared TypeScript package.',
-      image: '/projects/discord-gambling-bot.png',
+      image: '/projects/discord-gambling-bot-v2.png',
       technologies: [
         'Next.js',
         'TypeScript',
@@ -167,7 +174,7 @@ export const resume: Resume = resumeSchema.parse({
       title: 'Portfolio Platform',
       description:
         'A self-hosted Next.js portfolio platform running on a custom VPS with subdomain-based services, GitHub Actions deployment, and lightweight interactive features such as achievements and internal tools.',
-      image: '/projects/portfolio.png',
+      image: '/projects/portfolio-v2.png',
       technologies: [
         'Next.js',
         'TypeScript',
