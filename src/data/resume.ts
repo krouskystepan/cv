@@ -27,7 +27,7 @@ export const resume: Resume = resumeSchema.parse({
       responsibilities: [
         'Develop and maintain automated test suites in Python for automotive infotainment and connectivity systems in CARIAD projects',
         'Design and implement Smoke, Sanity, and regression test scenarios from Codebeamer specifications',
-        'Built a Codebeamer-driven campaign generator (own repo): export test cases by testset ID, render executable campaigns with Jinja2, validate inputs, prepare configurable bench environments (including GitHub ref branches), execute, and publish logs as GitHub Actions artifacts',
+        'Built a Codebeamer-driven campaign generator: export test cases by testset ID, render executable campaigns with Jinja2, validate inputs, prepare configurable bench environments (including GitHub ref branches), execute, and publish logs as GitHub Actions artifacts',
         'Wired campaign generation into the existing multi-step bench workflow (booking → flash software → prepare bench → campaign run → end booking) so teams can start runs from CI',
         'Upgraded the nightly (~01:00) Codebeamer sync so campaign definitions stay updated when specifications change',
         'Enabled teams to generate and run campaigns from a Codebeamer ID, including merging test cases from different projects into one final campaign',

@@ -27,7 +27,7 @@ export const resumeCs: Resume = resumeSchema.parse({
       responsibilities: [
         'Vyvíjel a udržoval automatizované testovací scénáře v Pythonu pro automobilové infotainment a konektivní systémy v projektech CARIAD',
         'Navrhoval a implementoval Smoke, Sanity a regresní testovací scénáře podle specifikací v Codebeamer',
-        'Postavil generátor kampaní řízený Codebeamer (vlastní repo): export test case podle testset ID, generování spustitelných kampaní přes Jinja2, validace, příprava konfigurovatelného bench prostředí (včetně GitHub ref větví), spuštění a publikace logů jako GitHub Actions artifacts',
+        'Postavil generátor kampaní napojený na Codebeamer: export test case podle testset ID, generování spustitelných kampaní přes Jinja2, validace, příprava konfigurovatelného bench prostředí (včetně GitHub ref větví), spuštění a publikace logů jako GitHub Actions artifacts',
         'Napojil generování kampaní na existující vícestupňový bench workflow (booking → flash SW → příprava benče → běh kampaně → ukončení bookingu), aby týmy mohly spouštět běhy z CI',
         'Upgradoval noční (~01:00) synchronizaci s Codebeamer tak, aby se definice kampaní aktualizovaly při změnách specifikací',
         'Umožnil týmům generovat a spouštět kampaně z Codebeamer ID včetně sloučení test case z různých projektů do jedné finální kampaně',
